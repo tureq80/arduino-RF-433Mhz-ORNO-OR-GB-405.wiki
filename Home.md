@@ -7,8 +7,8 @@ The default settings in the remote control sliders all DIP 5 to ON or 11111
 A ON : [11111][0FFFF][F0]
 tri-state = `111110FFFFF0` binary = `111111111100010101010100` decimal = `16762196`
 
-A OFF: [11111][0FFFF][0F]
-`111110FFFF0F`
+A OFF: [11111][0FFFF][0F] 
+tri-state = `111110FFFF0F` binary = `111111111100010101010001` decimal = `16762193`
 
 B ON : [11111][F0FFF][F0]
 
@@ -25,3 +25,12 @@ D OFF : [11111][FFF0F][0F]
 E ON : [11111][FFFF0][F0]
 
 E OFF : [11111][FFFF0][0F]
+
+
+Explanation tri-state to binary
+***
+tri-state = binary 
+
+* 00 = 0
+* 11 = 1
+* 01 = F 
