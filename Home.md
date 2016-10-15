@@ -29,7 +29,9 @@ E OFF : [11111][FFFF0][0F]
 
 Explanation tri-state to binary and to decimal
 ***
-binary = tri-state  
+![](http://i0.wp.com/tinkerman.cat/wp-content/uploads/2013/02/3tribits1.jpg?resize=500%2C155)
+
+binary = tri-state
 
 * 00 = 0
 * 11 = 1
