@@ -28,8 +28,8 @@ E ON : [11111][FFFF0][F0]
 E OFF : [11111][FFFF0][0F]
 
 
-Explanation tri-state to binary and to decimal
-***
+#Explanation tri-state to binary and to decimal
+
 Captured encoding RF remote control with the receiver RF433Mhz. DATA pin is connected via a resistor to the sound card for audio input and ground. After pressing the remote control to record the sound of the waves sent by the receiver 433Mhz using Audacity.
 
 ![](http://i0.wp.com/tinkerman.eldiariblau.net/wp-content/uploads/2013/03/00A1-codes.jpg)
@@ -37,13 +37,13 @@ Captured encoding RF remote control with the receiver RF433Mhz. DATA pin is conn
 
 ![](http://i0.wp.com/tinkerman.cat/wp-content/uploads/2013/02/3tribits1.jpg?resize=500%2C155)
 
-binary = tri-state
+# binary = tri-state
 
 * 00 = 0
 * 11 = 1
 * 01 = F 
 
-binary = decimal
+# binary = decimal
 * 111111111100010101010100 = 16762196
 * 111111111100010101010001 = 16762193
 * etc
