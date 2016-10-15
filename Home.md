@@ -5,7 +5,7 @@ Welcome to the arduino-RF-433Mhz-ORNO-OR-GB-405 wiki!
 The default settings in the remote control sliders all DIP 5 to ON or 11111 
 
 A ON : [11111][0FFFF][F0]
-`111110FFFFF0`
+tri-state = `111110FFFFF0` binary = `111111111100010101010100` decimal = `16762196`
 
 A OFF: [11111][0FFFF][0F]
 `111110FFFF0F`
