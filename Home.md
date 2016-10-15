@@ -27,10 +27,14 @@ E ON : [11111][FFFF0][F0]
 E OFF : [11111][FFFF0][0F]
 
 
-Explanation tri-state to binary
+Explanation tri-state to binary and to decimal
 ***
 tri-state = binary 
 
 * 00 = 0
 * 11 = 1
 * 01 = F 
+
+binary = decimal
+
+You must use the online converter e.g http://www.binaryhexconverter.com/binary-to-decimal-converter
