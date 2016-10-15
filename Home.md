@@ -29,15 +29,15 @@ E OFF : [11111][FFFF0][0F]
 
 Explanation tri-state to binary and to decimal
 ***
-tri-state = binary 
+binary = tri-state  
 
 * 00 = 0
 * 11 = 1
 * 01 = F 
 
 binary = decimal
-111111111100010101010100 = 16762196
-111111111100010101010001 = 16762193
-etc
+* 111111111100010101010100 = 16762196
+* 111111111100010101010001 = 16762193
+* etc
 
 You must use the online converter e.g http://www.binaryhexconverter.com/binary-to-decimal-converter
