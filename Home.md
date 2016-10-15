@@ -1,6 +1,6 @@
 Welcome to the arduino-RF-433Mhz-ORNO-OR-GB-405 wiki!
 
-explanation code list
+# Explanation pilot code list
 
 A ON : [11111][0FFFF][F0]
 
@@ -20,4 +20,4 @@ D OFF : [11111][FFF0F][0F]
 
 E ON : [11111][FFFF0][F0]
 
-E ON : [11111][FFFF0][0F]
+E OFF : [11111][FFFF0][0F]
