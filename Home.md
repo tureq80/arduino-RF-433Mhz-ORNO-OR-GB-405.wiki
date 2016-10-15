@@ -36,5 +36,8 @@ tri-state = binary
 * 01 = F 
 
 binary = decimal
+111111111100010101010100 = 16762196
+111111111100010101010001 = 16762193
+etc
 
 You must use the online converter e.g http://www.binaryhexconverter.com/binary-to-decimal-converter
